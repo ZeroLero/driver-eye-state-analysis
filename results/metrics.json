@@ -1,0 +1,272 @@
+[
+    {
+        "model": "Simple CNN",
+        "architecture_type": "Базовая сверточная нейронная сеть, обученная с нуля",
+        "input_image_size": "224x224",
+        "epochs": 3,
+        "batch_size": 32,
+        "accuracy": 0.605,
+        "precision_positive_class_Open_Eyes": 0.7442,
+        "recall_positive_class_Open_Eyes": 0.32,
+        "f1_score_positive_class_Open_Eyes": 0.4476,
+        "confusion_matrix": [
+            [
+                267,
+                33
+            ],
+            [
+                204,
+                96
+            ]
+        ],
+        "classification_report": {
+            "Closed_Eyes": {
+                "precision": 0.5668789808917197,
+                "recall": 0.89,
+                "f1-score": 0.6926070038910506,
+                "support": 300.0
+            },
+            "Open_Eyes": {
+                "precision": 0.7441860465116279,
+                "recall": 0.32,
+                "f1-score": 0.44755244755244755,
+                "support": 300.0
+            },
+            "accuracy": 0.605,
+            "macro avg": {
+                "precision": 0.6555325137016739,
+                "recall": 0.605,
+                "f1-score": 0.570079725721749,
+                "support": 600.0
+            },
+            "weighted avg": {
+                "precision": 0.6555325137016739,
+                "recall": 0.605,
+                "f1-score": 0.570079725721749,
+                "support": 600.0
+            }
+        },
+        "avg_inference_time_ms": 1.173,
+        "model_size_mb": 1.31,
+        "main_errors": {
+            "closed_eyes_predicted_as_open": 33,
+            "open_eyes_predicted_as_closed": 204
+        }
+    },
+    {
+        "model": "MobileNetV2",
+        "architecture_type": "Transfer learning, предобученная CNN-архитектура ImageNet",
+        "input_image_size": "224x224",
+        "epochs": 3,
+        "batch_size": 32,
+        "accuracy": 0.9033,
+        "precision_positive_class_Open_Eyes": 0.9201,
+        "recall_positive_class_Open_Eyes": 0.8833,
+        "f1_score_positive_class_Open_Eyes": 0.9014,
+        "confusion_matrix": [
+            [
+                277,
+                23
+            ],
+            [
+                35,
+                265
+            ]
+        ],
+        "classification_report": {
+            "Closed_Eyes": {
+                "precision": 0.8878205128205128,
+                "recall": 0.9233333333333333,
+                "f1-score": 0.9052287581699346,
+                "support": 300.0
+            },
+            "Open_Eyes": {
+                "precision": 0.9201388888888888,
+                "recall": 0.8833333333333333,
+                "f1-score": 0.9013605442176871,
+                "support": 300.0
+            },
+            "accuracy": 0.9033333333333333,
+            "macro avg": {
+                "precision": 0.9039797008547008,
+                "recall": 0.9033333333333333,
+                "f1-score": 0.9032946511938109,
+                "support": 600.0
+            },
+            "weighted avg": {
+                "precision": 0.9039797008547007,
+                "recall": 0.9033333333333333,
+                "f1-score": 0.903294651193811,
+                "support": 600.0
+            }
+        },
+        "avg_inference_time_ms": 4.115,
+        "model_size_mb": 11.07,
+        "main_errors": {
+            "closed_eyes_predicted_as_open": 23,
+            "open_eyes_predicted_as_closed": 35
+        }
+    },
+    {
+        "model": "ResNet50",
+        "architecture_type": "Transfer learning, предобученная CNN-архитектура ImageNet",
+        "input_image_size": "224x224",
+        "epochs": 3,
+        "batch_size": 32,
+        "accuracy": 0.5,
+        "precision_positive_class_Open_Eyes": 0.5,
+        "recall_positive_class_Open_Eyes": 1.0,
+        "f1_score_positive_class_Open_Eyes": 0.6667,
+        "confusion_matrix": [
+            [
+                0,
+                300
+            ],
+            [
+                0,
+                300
+            ]
+        ],
+        "classification_report": {
+            "Closed_Eyes": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 300.0
+            },
+            "Open_Eyes": {
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1-score": 0.6666666666666666,
+                "support": 300.0
+            },
+            "accuracy": 0.5,
+            "macro avg": {
+                "precision": 0.25,
+                "recall": 0.5,
+                "f1-score": 0.3333333333333333,
+                "support": 600.0
+            },
+            "weighted avg": {
+                "precision": 0.25,
+                "recall": 0.5,
+                "f1-score": 0.3333333333333333,
+                "support": 600.0
+            }
+        },
+        "avg_inference_time_ms": 11.732,
+        "model_size_mb": 93.63,
+        "main_errors": {
+            "closed_eyes_predicted_as_open": 300,
+            "open_eyes_predicted_as_closed": 0
+        }
+    },
+    {
+        "model": "EfficientNetB0",
+        "architecture_type": "Transfer learning, предобученная CNN-архитектура ImageNet",
+        "input_image_size": "224x224",
+        "epochs": 3,
+        "batch_size": 32,
+        "accuracy": 0.5,
+        "precision_positive_class_Open_Eyes": 0.5,
+        "recall_positive_class_Open_Eyes": 1.0,
+        "f1_score_positive_class_Open_Eyes": 0.6667,
+        "confusion_matrix": [
+            [
+                0,
+                300
+            ],
+            [
+                0,
+                300
+            ]
+        ],
+        "classification_report": {
+            "Closed_Eyes": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 300.0
+            },
+            "Open_Eyes": {
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1-score": 0.6666666666666666,
+                "support": 300.0
+            },
+            "accuracy": 0.5,
+            "macro avg": {
+                "precision": 0.25,
+                "recall": 0.5,
+                "f1-score": 0.3333333333333333,
+                "support": 600.0
+            },
+            "weighted avg": {
+                "precision": 0.25,
+                "recall": 0.5,
+                "f1-score": 0.3333333333333333,
+                "support": 600.0
+            }
+        },
+        "avg_inference_time_ms": 7.05,
+        "model_size_mb": 18.15,
+        "main_errors": {
+            "closed_eyes_predicted_as_open": 300,
+            "open_eyes_predicted_as_closed": 0
+        }
+    },
+    {
+        "model": "DenseNet121",
+        "architecture_type": "Transfer learning, предобученная CNN-архитектура ImageNet",
+        "input_image_size": "224x224",
+        "epochs": 3,
+        "batch_size": 32,
+        "accuracy": 0.89,
+        "precision_positive_class_Open_Eyes": 0.912,
+        "recall_positive_class_Open_Eyes": 0.8633,
+        "f1_score_positive_class_Open_Eyes": 0.887,
+        "confusion_matrix": [
+            [
+                275,
+                25
+            ],
+            [
+                41,
+                259
+            ]
+        ],
+        "classification_report": {
+            "Closed_Eyes": {
+                "precision": 0.870253164556962,
+                "recall": 0.9166666666666666,
+                "f1-score": 0.8928571428571429,
+                "support": 300.0
+            },
+            "Open_Eyes": {
+                "precision": 0.9119718309859155,
+                "recall": 0.8633333333333333,
+                "f1-score": 0.886986301369863,
+                "support": 300.0
+            },
+            "accuracy": 0.89,
+            "macro avg": {
+                "precision": 0.8911124977714387,
+                "recall": 0.8899999999999999,
+                "f1-score": 0.889921722113503,
+                "support": 600.0
+            },
+            "weighted avg": {
+                "precision": 0.8911124977714386,
+                "recall": 0.89,
+                "f1-score": 0.889921722113503,
+                "support": 600.0
+            }
+        },
+        "avg_inference_time_ms": 15.365,
+        "model_size_mb": 29.82,
+        "main_errors": {
+            "closed_eyes_predicted_as_open": 25,
+            "open_eyes_predicted_as_closed": 41
+        }
+    }
+]

@@ -1,0 +1,452 @@
+[
+    {
+        "datetime": "2026-06-26 15:08:54",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmg1.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.661,
+        "probability_open": 0.661,
+        "inference_time_ms": 501.116,
+        "closed_duration_seconds": 0,
+        "warning": "Глаза открыты."
+    },
+    {
+        "datetime": "2026-06-26 15:08:55",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmg2.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.6325,
+        "probability_open": 0.3675,
+        "inference_time_ms": 56.0,
+        "closed_duration_seconds": 0.0,
+        "warning": "Глаза закрыты, идет отсчет времени."
+    },
+    {
+        "datetime": "2026-06-26 15:08:57",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmgc1.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.7636,
+        "probability_open": 0.2364,
+        "inference_time_ms": 47.0,
+        "closed_duration_seconds": 1.565,
+        "warning": "Глаза закрыты, идет отсчет времени."
+    },
+    {
+        "datetime": "2026-06-26 15:08:58",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmgc2.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9616,
+        "probability_open": 0.9616,
+        "inference_time_ms": 47.0,
+        "closed_duration_seconds": 0,
+        "warning": "Глаза открыты."
+    },
+    {
+        "datetime": "2026-06-26 15:10:29",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmg1.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.661,
+        "probability_open": 0.661,
+        "inference_time_ms": 522.197,
+        "closed_duration_seconds": 0,
+        "warning": "Глаза открыты."
+    },
+    {
+        "datetime": "2026-06-26 15:10:31",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmg2.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.6325,
+        "probability_open": 0.3675,
+        "inference_time_ms": 109.192,
+        "closed_duration_seconds": 0.0,
+        "warning": "Глаза закрыты, идет отсчет времени."
+    },
+    {
+        "datetime": "2026-06-26 15:10:32",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmgc1.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.7636,
+        "probability_open": 0.2364,
+        "inference_time_ms": 44.812,
+        "closed_duration_seconds": 1.56,
+        "warning": "Глаза закрыты, идет отсчет времени."
+    },
+    {
+        "datetime": "2026-06-26 15:10:34",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmgc2.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9616,
+        "probability_open": 0.9616,
+        "inference_time_ms": 45.0,
+        "closed_duration_seconds": 0,
+        "warning": "Глаза открыты."
+    },
+    {
+        "datetime": "2026-06-26 15:11:49",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmg1.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.661,
+        "probability_open": 0.661,
+        "inference_time_ms": 532.525,
+        "closed_duration_seconds": 0,
+        "warning": "Глаза открыты."
+    },
+    {
+        "datetime": "2026-06-26 15:11:50",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmg2.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.6325,
+        "probability_open": 0.3675,
+        "inference_time_ms": 49.51,
+        "closed_duration_seconds": 0.0,
+        "warning": "Глаза закрыты, идет отсчет времени."
+    },
+    {
+        "datetime": "2026-06-26 15:11:52",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmgc1.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.7636,
+        "probability_open": 0.2364,
+        "inference_time_ms": 43.52,
+        "closed_duration_seconds": 1.563,
+        "warning": "Глаза закрыты, идет отсчет времени."
+    },
+    {
+        "datetime": "2026-06-26 15:11:54",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\tmgc2.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9616,
+        "probability_open": 0.9616,
+        "inference_time_ms": 45.508,
+        "closed_duration_seconds": 0,
+        "warning": "Глаза открыты."
+    },
+    {
+        "datetime": "2026-06-26 15:31:23",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_00977_0_1_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.8687,
+        "probability_open": 0.1313,
+        "inference_time_ms": 518.507,
+        "closed_duration_seconds": 0.0,
+        "warning": "Eyes closed, timer is running."
+    },
+    {
+        "datetime": "2026-06-26 15:31:28",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_00978_0_1_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.9016,
+        "probability_open": 0.0984,
+        "inference_time_ms": 50.951,
+        "closed_duration_seconds": 5.099,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:31:32",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0010_00135_0_0_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.6365,
+        "probability_open": 0.3635,
+        "inference_time_ms": 45.047,
+        "closed_duration_seconds": 8.493,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:31:32",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0010_00136_0_0_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.7874,
+        "probability_open": 0.2126,
+        "inference_time_ms": 48.131,
+        "closed_duration_seconds": 9.224,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:31:33",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00529_0_1_1_0_1_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9776,
+        "probability_open": 0.9776,
+        "inference_time_ms": 52.992,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:31:33",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00530_0_1_1_0_0_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9865,
+        "probability_open": 0.9865,
+        "inference_time_ms": 51.0,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:31:33",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00544_0_1_1_0_0_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9891,
+        "probability_open": 0.9891,
+        "inference_time_ms": 48.099,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:31:34",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00545_0_1_1_0_1_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9897,
+        "probability_open": 0.9897,
+        "inference_time_ms": 44.535,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:32:02",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_00977_0_1_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.8687,
+        "probability_open": 0.1313,
+        "inference_time_ms": 516.511,
+        "closed_duration_seconds": 0.0,
+        "warning": "Eyes closed, timer is running."
+    },
+    {
+        "datetime": "2026-06-26 15:33:53",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_00977_0_1_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.8687,
+        "probability_open": 0.1313,
+        "inference_time_ms": 522.165,
+        "closed_duration_seconds": 0.0,
+        "warning": "Eyes closed, timer is running."
+    },
+    {
+        "datetime": "2026-06-26 15:33:58",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_00978_0_1_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.9016,
+        "probability_open": 0.0984,
+        "inference_time_ms": 45.0,
+        "closed_duration_seconds": 4.929,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:34:01",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0010_00135_0_0_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.6365,
+        "probability_open": 0.3635,
+        "inference_time_ms": 53.001,
+        "closed_duration_seconds": 8.04,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:34:05",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0010_00136_0_0_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.7874,
+        "probability_open": 0.2126,
+        "inference_time_ms": 48.002,
+        "closed_duration_seconds": 11.627,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:34:07",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00529_0_1_1_0_1_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9776,
+        "probability_open": 0.9776,
+        "inference_time_ms": 52.528,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:34:08",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00530_0_1_1_0_0_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9865,
+        "probability_open": 0.9865,
+        "inference_time_ms": 49.183,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:34:09",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00544_0_1_1_0_0_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9891,
+        "probability_open": 0.9891,
+        "inference_time_ms": 53.033,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:34:09",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00545_0_1_1_0_1_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9897,
+        "probability_open": 0.9897,
+        "inference_time_ms": 54.003,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:34:23",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_00977_0_1_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.8687,
+        "probability_open": 0.1313,
+        "inference_time_ms": 504.511,
+        "closed_duration_seconds": 0.0,
+        "warning": "Eyes closed, timer is running."
+    },
+    {
+        "datetime": "2026-06-26 15:34:27",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_00978_0_1_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.9016,
+        "probability_open": 0.0984,
+        "inference_time_ms": 46.0,
+        "closed_duration_seconds": 3.728,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:34:27",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0010_00135_0_0_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.6365,
+        "probability_open": 0.3635,
+        "inference_time_ms": 46.001,
+        "closed_duration_seconds": 3.776,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:34:29",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0010_00136_0_0_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.7874,
+        "probability_open": 0.2126,
+        "inference_time_ms": 50.0,
+        "closed_duration_seconds": 5.947,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:34:29",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00529_0_1_1_0_1_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9776,
+        "probability_open": 0.9776,
+        "inference_time_ms": 47.512,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:34:30",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00530_0_1_1_0_0_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9865,
+        "probability_open": 0.9865,
+        "inference_time_ms": 48.002,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:34:31",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00544_0_1_1_0_0_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9891,
+        "probability_open": 0.9891,
+        "inference_time_ms": 49.001,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:34:31",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00545_0_1_1_0_1_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9897,
+        "probability_open": 0.9897,
+        "inference_time_ms": 46.993,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:35:38",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0004_01040_0_0_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.7858,
+        "probability_open": 0.2142,
+        "inference_time_ms": 535.434,
+        "closed_duration_seconds": 0.0,
+        "warning": "Eyes closed, timer is running."
+    },
+    {
+        "datetime": "2026-06-26 15:35:42",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0004_01042_0_0_0_0_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.8916,
+        "probability_open": 0.1084,
+        "inference_time_ms": 48.998,
+        "closed_duration_seconds": 3.669,
+        "warning": "WARNING: driver may be asleep!"
+    },
+    {
+        "datetime": "2026-06-26 15:36:00",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_00997_0_1_0_1_0_01.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.8871,
+        "probability_open": 0.8871,
+        "inference_time_ms": 51.0,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:36:03",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0006_01011_0_1_0_1_0_01.png",
+        "predicted_class": "Closed_Eyes",
+        "confidence": 0.746,
+        "probability_open": 0.254,
+        "inference_time_ms": 46.004,
+        "closed_duration_seconds": 0.0,
+        "warning": "Eyes closed, timer is running."
+    },
+    {
+        "datetime": "2026-06-26 15:36:13",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00529_0_1_1_0_1_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9776,
+        "probability_open": 0.9776,
+        "inference_time_ms": 48.0,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:36:24",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00530_0_1_1_0_0_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9865,
+        "probability_open": 0.9865,
+        "inference_time_ms": 46.999,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:36:35",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00544_0_1_1_0_0_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9891,
+        "probability_open": 0.9891,
+        "inference_time_ms": 52.056,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    },
+    {
+        "datetime": "2026-06-26 15:36:36",
+        "image_path": "C:\\Users\\Zero Lero\\Documents\\DPI\\test_images\\s0035_00545_0_1_1_0_1_02.png",
+        "predicted_class": "Open_Eyes",
+        "confidence": 0.9897,
+        "probability_open": 0.9897,
+        "inference_time_ms": 51.607,
+        "closed_duration_seconds": 0,
+        "warning": "Eyes are open."
+    }
+]

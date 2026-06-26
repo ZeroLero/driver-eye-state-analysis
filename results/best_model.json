@@ -1,0 +1,7 @@
+{
+    "best_model": "MobileNetV2",
+    "reason": "Выбрана модель с наилучшим F1-score для класса Closed_Eyes и высокой общей accuracy.",
+    "f1_closed_eyes": 0.9052,
+    "accuracy": 0.9033,
+    "model_file": "mobilenetv2_clean.keras"
+}

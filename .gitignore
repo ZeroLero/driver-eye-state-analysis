@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Dataset
+dataset/
+
+# Temporary files
+*.tmp
+*.log
+
+# Excel temp files
+~$*.xlsx
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
